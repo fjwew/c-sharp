@@ -1,4 +1,5 @@
-﻿using System.Text;
+﻿using System.Globalization;
+using System.Text;
 
 namespace _01_intro
 {
@@ -37,8 +38,44 @@ namespace _01_intro
 
 
             Console.OutputEncoding = Encoding.UTF8;
-            Console.WriteLine("ето українская комната, а ето українци");
+            Console.ForegroundColor = ConsoleColor.Yellow;
+            Console.BackgroundColor = ConsoleColor.Blue;
+            Console.WriteLine("\n\n\t                                            ");
+            Console.WriteLine("\t   о! украінская! ето українская комната!   ");
+            Console.WriteLine("\t                                            ");
+            Console.ForegroundColor = ConsoleColor.Blue;
+            Console.BackgroundColor = ConsoleColor.Yellow;
+            Console.WriteLine("\t                                            ");
+            Console.WriteLine("\t   а ето тогда получаєтса.. українци! і о   ");
+            Console.WriteLine("\t                                            \n");
 
-        }
+            Console.BackgroundColor = ConsoleColor.Black;
+            Console.ForegroundColor = ConsoleColor.White;
+
+            Nullable<int> k = null;
+            int? K = null;
+
+            int A = 4;
+            Int32 B = 45;
+
+            int digit = 0;
+            string res = "";
+
+            if (digit == null)
+                res = "empty";
+            else
+                res = "full";
+
+            res = (digit == null) ? "empty" : "full";
+            res = digit??"empty";
+
+
+
+
+
+
+
+
+        }   
     }
 }

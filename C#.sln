@@ -19,6 +19,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "04-intro-to-oop", "04-intro
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "04-homework", "04-homework\04-homework.csproj", "{7E32971B-C5DC-4A13-A2E7-89E3023F9B81}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "06-classesStructures-refOutParams", "06-classesStructures-refOutParams\06-classesStructures-refOutParams.csproj", "{5964A5BE-D59A-48AB-8D11-0B50515BBA8B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "06-homework", "06-homework\06-homework.csproj", "{5B9CFED4-B4FC-43F7-B30A-D1F610AE581E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -57,6 +61,14 @@ Global
 		{7E32971B-C5DC-4A13-A2E7-89E3023F9B81}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7E32971B-C5DC-4A13-A2E7-89E3023F9B81}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7E32971B-C5DC-4A13-A2E7-89E3023F9B81}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5964A5BE-D59A-48AB-8D11-0B50515BBA8B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5964A5BE-D59A-48AB-8D11-0B50515BBA8B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5964A5BE-D59A-48AB-8D11-0B50515BBA8B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5964A5BE-D59A-48AB-8D11-0B50515BBA8B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5B9CFED4-B4FC-43F7-B30A-D1F610AE581E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B9CFED4-B4FC-43F7-B30A-D1F610AE581E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B9CFED4-B4FC-43F7-B30A-D1F610AE581E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B9CFED4-B4FC-43F7-B30A-D1F610AE581E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
